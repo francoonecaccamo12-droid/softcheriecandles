@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Soft Cheri Candles | Candele Artigianali di Design</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+:root{
+--blush:#f8e8e8;
+--softpink:#f3d6d6;
+--accent:#c97b84;
+--dark:#2b2b2b;
+}
+
+body{
+font-family:'Inter',sans-serif;
+background:var(--blush);
+color:var(--dark);
+}
+
+/* HEADER */
+
+header{
+position:fixed;
+top:0;
+width:100%;
+padding:25px 10%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(248,232,232,0.9);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+.logo{
+font-family:'Playfair Display',serif;
+font-size:1.4rem;
+letter-spacing:2px;
+}
+
+nav a{
+margin-left:40px;
+text-decoration:none;
+color:var(--dark);
+font-size:0.9rem;
+letter-spacing:1px;
+transition:0.3s;
+}
+
+nav a:hover{
+color:var(--accent);
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+background:
+linear-gradient(rgba(0,0,0,0.25),rgba(0,0,0,0.25)),
+url('https://images.unsplash.com/photo-1603006905003-be475563bc59?w=1600&q=80&auto=format');
+background-size:cover;
+background-position:center;
+color:white;
+padding:0 20px;
+}
+
+.hero h1{
+font-family:'Playfair Display',serif;
+font-size:4rem;
+font-weight:500;
+}
+
+.hero p{
+margin-top:30px;
+font-size:1.2rem;
+opacity:0.9;
+}
+
+.btn{
+display:inline-block;
+margin-top:40px;
+padding:18px 50px;
+border:1px solid white;
+color:white;
+text-decoration:none;
+transition:0.4s;
+}
+
+.btn:hover{
+background:white;
+color:black;
+}
+
+/* SECTIONS */
+
+section{
+padding:140px 10%;
+}
+
+/* PRODUCTS */
+
+.products{
+text-align:center;
+}
+
+.products h2{
+font-family:'Playfair Display',serif;
+font-size:2.5rem;
+margin-bottom:80px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:60px;
+}
+
+.card{
+background:white;
+padding:20px;
+transition:0.4s;
+cursor:pointer;
+border-radius:8px;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 20px 40px rgba(0,0,0,0.08);
+}
+
+.card img{
+width:100%;
+height:350px;
+object-fit:cover;
+border-radius:6px;
+}
+
+.card h3{
+margin-top:20px;
+font-weight:500;
+}
+
+.price{
+margin-top:10px;
+opacity:0.7;
+}
+
+/* INFO SECTION */
+
+.info{
+background:white;
+text-align:center;
+}
+
+.info h2{
+font-family:'Playfair Display',serif;
+font-size:2.3rem;
+margin-bottom:50px;
+}
+
+.info-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:40px;
+max-width:1000px;
+margin:auto;
+}
+
+.info-box{
+padding:30px;
+background:var(--softpink);
+border-radius:10px;
+}
+
+.info-box h3{
+margin-bottom:15px;
+font-weight:500;
+}
+
+.info-box p{
+font-size:0.9rem;
+line-height:1.6;
+}
+
+/* ABOUT */
+
+.about{
+background:var(--softpink);
+text-align:center;
+}
+
+.about h2{
+font-family:'Playfair Display',serif;
+font-size:2.3rem;
+margin-bottom:40px;
+}
+
+.about p{
+max-width:700px;
+margin:auto;
+line-height:1.8;
+}
+
+/* CTA */
+
+.cta{
+background:var(--dark);
+color:white;
+text-align:center;
+padding:120px 20px;
+}
+
+.cta h2{
+font-family:'Playfair Display',serif;
+font-size:2.3rem;
+}
+
+.cta a{
+display:inline-block;
+margin-top:40px;
+padding:18px 50px;
+border:1px solid white;
+color:white;
+text-decoration:none;
+transition:0.4s;
+}
+
+.cta a:hover{
+background:white;
+color:black;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:50px;
+font-size:0.8rem;
+opacity:0.6;
+background:var(--blush);
+}
+
+@media(max-width:900px){
+.hero h1{
+font-size:2.5rem;
+}
+}
+
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">SOFT CHERI CANDLES</div>
+<nav>
+<a href="#collezione">Collezione</a>
+<a href="#info">Informazioni</a>
+<a href="#contatti">Contatti</a>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h1>Candele che raccontano emozioni</h1>
+<p>Artigianalità, design e delicatezza in ogni forma.</p>
+<a href="#collezione" class="btn">Scopri la Collezione</a>
+</div>
+</section>
+
+<section id="collezione" class="products">
+<h2>Le Nostre Creazioni</h2>
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1602526219043-0e8b7f38e556?w=800&q=80&auto=format" loading="lazy">
+<h3>Candela Bubble</h3>
+<div class="price">€22</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1604940500628-9e5a6d0d6f90?w=800&q=80&auto=format" loading="lazy">
+<h3>Forma Astratta</h3>
+<div class="price">€28</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1616628182501-0d5d7bf0291e?w=800&q=80&auto=format" loading="lazy">
+<h3>Linea Minimal</h3>
+<div class="price">€19</div>
+</div>
+
+</div>
+</section>
+
+<section id="info" class="info">
+<h2>Perché scegliere Soft Cheri Candles</h2>
+
+<div class="info-grid">
+
+<div class="info-box">
+<h3>100% Artigianali</h3>
+<p>Ogni candela è realizzata a mano con cura e attenzione ai dettagli, utilizzando cere di alta qualità.</p>
+</div>
+
+<div class="info-box">
+<h3>Personalizzabili</h3>
+<p>Su richiesta realizziamo candele personalizzate per eventi, colori specifici e forme dedicate.</p>
+</div>
+
+<div class="info-box">
+<h3>Perfette per Ogni Occasione</h3>
+<p>Ideali come bomboniere, regali speciali o elementi d’arredo per rendere unico ogni ambiente.</p>
+</div>
+
+<div class="info-box">
+<h3>Spedizioni in tutta Italia</h3>
+<p>Spediamo in tutta Italia con imballaggi sicuri per garantire che le tue candele arrivino perfette.</p>
+</div>
+
+</div>
+</section>
+
+<section id="contatti" class="cta">
+<h2>Contattaci per una creazione personalizzata</h2>
+<a href="#">Scrivici su Instagram</a>
+</section>
+
+<footer>
+© 2025 Soft Cheri Candles – Handmade with Love
+</footer>
+
+</body>
+</html>
